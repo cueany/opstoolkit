@@ -1,6 +1,10 @@
 {
-  "latest_version": "1.0.0",
-  "download_url": "https://cueany.github.io/opstoolkit/opstoolkit_v1.0.0.zip",
-  "sha256": "",
-  "changelog": "初始版本发布"
+  "latest_version": "1.0.2",
+  "min_version": "1.0.2",
+  "download_url": "https://github.com/cueany/opstoolkit/releases/download/v1.0.2/opstoolkit_v1.0.2.zip",
+  "sha256": "018650e7c305a371cf6db6f71292c9ebacbe5908681ac72b9224938e39be6140",
+  "signature": "E3e/lCuPxZggaAF+MCl6tVCA+ev9VGb9RdQxajoq8jbTqvqya3OtNi1CgxXnHPibc547+pBXr6xoaZ+w3OeVl+13wtnU+xIHckgD70E8eonR8xIbNsJOXuNQ6Gds7Nv4BvToVd6oojPIPgphx9S3qzJ4mYdko2NvdF1sfh5LLYATcQEtLoItGa6nfqk8dF+ljXsVpdSGhZCj67/nFQUGT4NlQF/vO51Tn/mjQewvOUhtQG/uwQk0VQRn9LQG8gOq6VnO7aIhUOfv2OhvhWYYbmnSjL07in/CKWVtmBgiOIyuJfhDZEbXqNbXSTj78AMWBwAOoT11p7+SEeddJr0EgA==",
+  "changelog": "Version 1.0.2",
+  "mandatory": false,
+  "publish_time": "2026-07-13T09:01:35.136806Z"
 }
